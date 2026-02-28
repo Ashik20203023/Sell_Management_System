@@ -1,0 +1,15 @@
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\bin\Debug\net9.0\SellManagementSystem.Data.deps.json
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\bin\Debug\net9.0\SellManagementSystem.Data.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\bin\Debug\net9.0\SellManagementSystem.Data.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\bin\Debug\net9.0\SellManagementSystem.Entities.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\bin\Debug\net9.0\SellManagementSystem.Entities.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.csproj.AssemblyReference.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.AssemblyInfoInputs.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.AssemblyInfo.cs
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.csproj.CoreCompileInputs.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellMana.B4F564F2.Up2Date
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\refint\SellManagementSystem.Data.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\SellManagementSystem.Data.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Data\obj\Debug\net9.0\ref\SellManagementSystem.Data.dll

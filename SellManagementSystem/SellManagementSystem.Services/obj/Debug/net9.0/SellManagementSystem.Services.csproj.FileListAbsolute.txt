@@ -1,0 +1,17 @@
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Services.deps.json
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Services.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Services.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Data.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Entities.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Data.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\bin\Debug\net9.0\SellManagementSystem.Entities.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.csproj.AssemblyReference.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.AssemblyInfoInputs.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.AssemblyInfo.cs
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.csproj.CoreCompileInputs.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellMana.52CCFC4C.Up2Date
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\refint\SellManagementSystem.Services.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\SellManagementSystem.Services.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Services\obj\Debug\net9.0\ref\SellManagementSystem.Services.dll

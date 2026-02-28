@@ -1,0 +1,6 @@
+@SellManagementSystem_HostAddress = http://localhost:5079
+
+GET {{SellManagementSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "lE++0QWp9/g=",
+  "success": true,
+  "projectFilePath": "D:\\Personal_Project\\SellManagementSystem\\SellManagementSystem\\SellManagementSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASUS TUF GAMING F16\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.8\\microsoft.aspnetcore.openapi.9.0.8.nupkg.sha512",
+    "C:\\Users\\ASUS TUF GAMING F16\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}

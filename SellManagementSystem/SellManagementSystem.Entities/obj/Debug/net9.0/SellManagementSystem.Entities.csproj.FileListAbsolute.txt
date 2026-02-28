@@ -1,0 +1,11 @@
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\bin\Debug\net9.0\SellManagementSystem.Entities.deps.json
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\bin\Debug\net9.0\SellManagementSystem.Entities.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\bin\Debug\net9.0\SellManagementSystem.Entities.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\SellManagementSystem.Entities.GeneratedMSBuildEditorConfig.editorconfig
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\SellManagementSystem.Entities.AssemblyInfoInputs.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\SellManagementSystem.Entities.AssemblyInfo.cs
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\SellManagementSystem.Entities.csproj.CoreCompileInputs.cache
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\SellManagementSystem.Entities.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\refint\SellManagementSystem.Entities.dll
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\SellManagementSystem.Entities.pdb
+D:\Personal_Project\SellManagementSystem\SellManagementSystem.Entities\obj\Debug\net9.0\ref\SellManagementSystem.Entities.dll
